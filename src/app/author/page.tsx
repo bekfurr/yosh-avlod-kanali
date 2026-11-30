@@ -208,7 +208,7 @@ export default function AuthorPage() {
       name: 'ELBEK DESIGN VA WEB DASTURCHI',
       role: curr.roles.designer,
       telegram: 'https://t.me/elbekdesign_va_webdasturchi',
-      avatar: '/elbek.png'
+      avatar: '/elbek.webp'
     }
   ];
 
