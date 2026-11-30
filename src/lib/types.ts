@@ -1,3 +1,5 @@
+import type { ComponentType } from 'react';
+
 export interface Video {
     id: string;
     title: string;
@@ -29,6 +31,35 @@ export interface OperatingSystem {
     targetAudience: string;
     category: 'Cybersecurity' | 'Windows' | 'General';
     tags: string[];
-    accentColor: string; // Hex or tailwind-friendly color for glow
+    accentColor: string;
+    logo: ComponentType;
+    downloadSize: string;
+    variants?: {
+        language: string;
+        architecture: string;
+        downloadUrl: string;
+        downloadSize?: string;
+    }[];
+    productKeys?: { edition: string; key: string }[];
+}
+
+export interface LocalAITool {
+    id: string;
+    title: string;
+    description: Record<string, string>;
+    url: string;
+    tag: string;
+    category: 'Engine' | 'GUI' | 'Hub' | 'Suite';
+    accentColor: string;
+}
+
+export interface OfficeProduct {
+    id: string;
+    title: string;
+    description: Record<string, string>;
+    downloadUrl: string;
+    version: string;
+    size: string;
+    accentColor: string;
 }
 
